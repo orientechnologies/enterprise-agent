@@ -241,13 +241,6 @@
         </dependency>
         <dependency>
             <groupId>com.orientechnologies</groupId>
-            <artifactId>orientdb-lucene</artifactId>
-            <version>${project.parent.version}</version>
-            <type>test-jar</type>
-            <scope>test</scope>
-        </dependency>
-        <dependency>
-            <groupId>com.orientechnologies</groupId>
             <artifactId>orientdb-graphdb</artifactId>
             <version>${project.parent.version}</version>
             <scope>test</scope>
@@ -296,7 +289,7 @@
                             </execution>
                         </executions>
                         <configuration>
-                            <finalName>agent-plugin-${version}</finalName>
+                            <finalName>agent-${version}</finalName>
                             <dependencyReducedPomLocation>${basedir}/target/dependency-reduced-pom.xml</dependencyReducedPomLocation>
                         </configuration>
                     </plugin>
